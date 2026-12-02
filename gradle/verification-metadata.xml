@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="arm-grader-cpp" version="0.1.0">
-         <artifact name="arm-grader-cpp-0.1.0-linuxx86-64.zip"><sha256 value="2dfdcfa459243723b2afc409c3b81b461e546dc502e564fc3d74294f36516e0e"/></artifact>
+      <component group="dev.codeblvd" name="arm-grader-cpp" version="0.1.1">
+         <artifact name="arm-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="1abd2ce8b299b46926ff7b67e53209352260bae1ba730c510b75ae3837bd6302"/></artifact>
       </component>
    </components>
 </verification-metadata>
