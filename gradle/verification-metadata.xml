@@ -12,6 +12,7 @@
    <components>
       <component group="dev.codeblvd" name="arm-grader-cpp" version="0.1.1">
          <artifact name="arm-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="1abd2ce8b299b46926ff7b67e53209352260bae1ba730c510b75ae3837bd6302"/></artifact>
+         <artifact name="arm-grader-cpp-0.1.1-linuxarm64.zip"><sha256 value="ad9c179dbd69c43caaa2d61ced69fe95a41d0cc26cf46129ba7c108abfe6aea9"/></artifact>
       </component>
    </components>
 </verification-metadata>
